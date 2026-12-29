@@ -12,7 +12,13 @@ Approximate minutes for the Note or reply alone at 220 words per minute. Clips a
 
 ### Are they walking or dancing?
 
-Look at the feet of the two women in yellow. Then try reading the sign above them. Ian wondered how Roope kept his distinctive style while trying so many tools. Hear Ian’s question at 17:47 and Roope’s answer at 19:26.
+I can’t quite decide.
+
+Look at the feet of the two women in yellow. Then try reading the sign above them. What fascinates Roope Rainisto, the artist who created this image, is when something looks real but you can’t quite put your finger on why it isn’t.
+
+Ian Rogers wondered how much of what we see in Roope’s work reflects the artist himself and how much reflects the limitations of AI in 2023.
+
+Did Roope deliberately make use of those limitations?
 
 [The introduction Ian Rogers made](https://goolamabbas.substack.com/p/the-introduction-ian-rogers-made) · [Would I still write that paragraph?](https://substack.com/@goolamabbas/note/c-423819036)
 
@@ -180,8 +186,8 @@ Recorded 2024-05-09
 
 - [08:22 Where does Roope keep his computer?](https://youtu.be/hVPPIxXvwBI?t=502)
 - [11:27 Recognising an anonymous work](https://youtu.be/hVPPIxXvwBI?t=687)
-- [17:47 Ian asks about a recognisable style](https://youtu.be/hVPPIxXvwBI?t=1067)
-- [19:26 Roope answers Ian](https://youtu.be/hVPPIxXvwBI?t=1166)
+- [17:47 Ian asks whether Roope deliberately uses AI’s limitations](https://youtu.be/hVPPIxXvwBI?t=1067)
+- [19:26 Roope answers Ian on working with those limitations](https://youtu.be/hVPPIxXvwBI?t=1166)
 - [25:02 What does the label “AI art” tell you?](https://youtu.be/hVPPIxXvwBI?t=1502)
 - [26:24 Learning screenwriting and AI together](https://youtu.be/hVPPIxXvwBI?t=1584)
 
