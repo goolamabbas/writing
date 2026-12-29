@@ -941,7 +941,7 @@
       "id": "410716198",
       "format": "Note",
       "title": "Would you read the comments first?",
-      "summary": "I asked Shamir about AI-generated audio dramas. He turned the question back on me.",
+      "summary": "Shamir told me he could easily spend the whole day taking in other people’s thoughts instead of doing the much harder work of forming his own.",
       "topics": [
         "Art & creativity",
         "AI in practice"
@@ -968,7 +968,8 @@
           "id": "shamir",
           "label": "Watch the Roundtable"
         }
-      ]
+      ],
+      "clip_source": "https://youtu.be/inRb2pwPQMc?t=2782"
     },
     {
       "id": "shamir",
@@ -1407,32 +1408,32 @@
     {
       "item": "search",
       "question": "Can I keep my AI and change how it searches?",
-      "intro": "I asked two assistants to find 15 young UK companies. Finding them was the easy part. How quickly were their teams growing?",
-      "more": "See what changed when I connected a search service, then try it with a question of your own.",
+      "intro": "I asked two AI assistants to find 15 young UK companies and tell me how quickly their teams were growing.",
+      "more": "Claude Code found 12 qualifying companies but couldn’t verify annual staff growth for any of them.\n\nUsing Codex with Exa and my research skill, I found all 15 companies and annual growth figures for 12.",
       "label": "AI search",
       "alternative": "410022610"
     },
     {
       "item": "refik",
       "question": "What if a paintbrush could think?",
-      "intro": "In 2023, Refik Anadol described a museum he wanted to build. Nearly three years later, I recognised something from our conversation in its first exhibition.",
-      "more": "Watch the short clip, then read two very different accounts from people who visited.",
+      "intro": "In 2023, Refik Anadol described AI to me as “a thinking brush”.",
+      "more": "Nearly three years later, visitors to his museum, DATALAND, could draw with their fingers and watch their lines turn into landscapes.\n\nThe installation was called Thinking Brush.",
       "label": "Art & AI",
       "alternative": "424756254"
     },
     {
       "item": "shamir",
       "question": "Could you spot the future and still struggle to find a customer?",
-      "intro": "Shamir Allibhai could see why someone might want to know whether a recording had been tampered with. Finding a customer was another matter.",
-      "more": "What did he do differently when he built a tool for video editors?",
+      "intro": "In 2017, Shamir Allibhai couldn’t find enough customers willing to pay to check whether a recording had been tampered with.",
+      "more": "Years later, with Eddie AI, he tackled a problem video editors were already being paid to solve.\n\nFilm an interview with three cameras and somebody has to synchronise all three recordings before the editor can begin shaping the story.",
       "label": "Building a business",
-      "alternative": "419917049"
+      "alternative": "414719259"
     },
     {
       "item": "council",
       "question": "What might one answer leave out?",
-      "intro": "When I ask my AI assistant for advice, I sometimes wonder what it hasn’t considered. What if I could ask the same AI to look at the decision five different ways?",
-      "more": "Try the bakery example and see which argument changes your mind.",
+      "intro": "Imagine you run a small bakery. A hotel wants you to supply its breakfasts. Could you win its banquet business too?",
+      "more": "One of my AI advisers suggested trying out a banquet order on a Tuesday. The bakery was closed, so the kitchen would be available.\n\nAll five reviewers questioned the idea that this would be cheap. Who would open the kitchen, and how much would it cost to bring someone in on their day off?",
       "label": "Decisions",
       "alternative": "council-guide"
     }
@@ -1457,7 +1458,7 @@
       {
         "name": "Shamir Allibhai",
         "title": "An invention without a customer",
-        "text": "Shamir could see a future in which people would need to check whether a recording was genuine. Who was willing to pay for that in 2017?",
+        "text": "Shamir saw why people might want to check whether a recording was genuine. He walked away because too few customers were willing to pay for it in 2017.",
         "item": "419917049",
         "link": "Read the Note about Shamir"
       },

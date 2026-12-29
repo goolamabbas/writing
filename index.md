@@ -24,25 +24,41 @@ Did Roope deliberately make use of those limitations?
 
 ### Can I keep my AI and change how it searches?
 
-I asked two assistants to find 15 young UK companies. Finding them was the easy part. How quickly were their teams growing? See what changed when I connected a search service, then try it with a question of your own.
+I asked two AI assistants to find 15 young UK companies and tell me how quickly their teams were growing.
+
+Claude Code found 12 qualifying companies but couldn’t verify annual staff growth for any of them.
+
+Using Codex with Exa and my research skill, I found all 15 companies and annual growth figures for 12.
 
 [Keep Your AI. Upgrade How It Searches.](https://goolamabbas.substack.com/p/keep-your-ai-upgrade-how-it-searches) · [Which search tools did I give my assistant?](https://substack.com/@goolamabbas/note/c-410022610)
 
 ### What if a paintbrush could think?
 
-In 2023, Refik Anadol described a museum he wanted to build. Nearly three years later, I recognised something from our conversation in its first exhibition. Watch the short clip, then read two very different accounts from people who visited.
+In 2023, Refik Anadol described AI to me as “a thinking brush”.
+
+Nearly three years later, visitors to his museum, DATALAND, could draw with their fingers and watch their lines turn into landscapes.
+
+The installation was called Thinking Brush.
 
 [Refik Anadol and the Thinking Brush](https://goolamabbas.substack.com/p/conviction-before-the-world-catches-up) · [DATALAND and the thinking brush](https://substack.com/@goolamabbas/note/c-424756254)
 
 ### Could you spot the future and still struggle to find a customer?
 
-Shamir Allibhai could see why someone might want to know whether a recording had been tampered with. Finding a customer was another matter. What did he do differently when he built a tool for video editors?
+In 2017, Shamir Allibhai couldn’t find enough customers willing to pay to check whether a recording had been tampered with.
 
-[Being Right About the Future Isn't Enough to Build a Business](https://goolamabbas.substack.com/p/being-right-about-the-future-shamir-allibhai) · [When is an invention a business?](https://substack.com/@goolamabbas/note/c-419917049)
+Years later, with Eddie AI, he tackled a problem video editors were already being paid to solve.
+
+Film an interview with three cameras and somebody has to synchronise all three recordings before the editor can begin shaping the story.
+
+[Being Right About the Future Isn't Enough to Build a Business](https://goolamabbas.substack.com/p/being-right-about-the-future-shamir-allibhai) · [How many jobs are hidden inside video editing?](https://substack.com/@goolamabbas/note/c-414719259)
 
 ### What might one answer leave out?
 
-When I ask my AI assistant for advice, I sometimes wonder what it hasn’t considered. What if I could ask the same AI to look at the decision five different ways? Try the bakery example and see which argument changes your mind.
+Imagine you run a small bakery. A hotel wants you to supply its breakfasts. Could you win its banquet business too?
+
+One of my AI advisers suggested trying out a banquet order on a Tuesday. The bakery was closed, so the kitchen would be available.
+
+All five reviewers questioned the idea that this would be cheap. Who would open the kitchen, and how much would it cost to bring someone in on their day off?
 
 [How I discovered a way to look at a decision from five different points of view using the same AI](https://goolamabbas.substack.com/p/how-i-discovered-a-way-to-look-at) · [Portable LLM Council](https://goolamabbas.github.io/portable-llm-council/)
 
@@ -50,7 +66,7 @@ When I ask my AI assistant for advice, I sometimes wonder what it hasn’t consi
 
 Roope Rainisto · Imagine spending two weeks getting a game to work, only to discover you don’t enjoy playing it. Roope suggested that building it more quickly with AI could make it easier to let go. [Would I still write that paragraph?](https://substack.com/@goolamabbas/note/c-423819036)
 
-Shamir Allibhai · Shamir could see a future in which people would need to check whether a recording was genuine. Who was willing to pay for that in 2017? [When is an invention a business?](https://substack.com/@goolamabbas/note/c-419917049)
+Shamir Allibhai · Shamir saw why people might want to check whether a recording was genuine. He walked away because too few customers were willing to pay for it in 2017. [When is an invention a business?](https://substack.com/@goolamabbas/note/c-419917049)
 
 Yusuf Goolamabbas · I wondered whether writing a difficult paragraph had helped me understand the subject well enough to leave the paragraph out. [Would I still write that paragraph?](https://substack.com/@goolamabbas/note/c-423819036)
 
@@ -641,6 +657,8 @@ There's a small experiment worth trying.
 The next time you read something interesting, write down what you think about it before opening the comments.
 
 Then see whether reading them changes your mind.
+
+**In the clip** · Shamir told me he could easily spend the whole day taking in other people’s thoughts instead of doing the much harder work of forming his own. [Watch from 46:22](https://youtu.be/inRb2pwPQMc?t=2782)
 
 Write down your reaction before opening the comments. Then see whether you change your mind.
 
