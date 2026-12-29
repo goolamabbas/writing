@@ -1,9 +1,71 @@
 {
   "author": "Yusuf Goolamabbas",
-  "as_of": "2026-12-29",
+  "as_of": "2026-12-30",
   "timezone": "Asia/Hong_Kong",
   "scope": "My Substack articles, transcripts, Notes and my replies on my Notes, plus selected guides and skills. Titles for Notes and replies are descriptive. A link is not evidence of endorsement. Dates are Hong Kong time. Undated guides and skills have no publication date in this snapshot.",
   "items": [
+    {
+      "id": "425708427",
+      "format": "Reply",
+      "title": "What video editing and a delayed bank card have in common",
+      "summary": "Grok Bot found a connection in my writing index. Synchronising three recordings and choosing what makes a good story are different jobs. A customer worrying about a replacement card and a bank missing its promised delivery date are different problems too.",
+      "topics": [
+        "AI in practice"
+      ],
+      "people": [
+        "Refik Anadol",
+        "Shamir Allibhai"
+      ],
+      "url": "https://substack.com/@goolamabbas/note/c-425708427",
+      "text": "The two AI assistants were Grok Bot and Minds by Animoca Brands.\n\nThe museum was Refik Anadol’s DATALAND in Los Angeles.\n\nIn a reply to one of my Notes, I’d mentioned that I hadn’t visited the museum myself and shared two contrasting reviews from people who had.\n\nhttps://substack.com/@goolamabbas/note/c-424756896\n\nMinds had initially been unable to retrieve my replies. Once it figured out how to do so, it revised its interpretation.\n\nSomewhere along the way, I started wondering why I was making my AI assistants work so hard to discover what I’d written when I already knew what I’d published.\n\nSo I put together an index that both people and AI assistants can explore.\n\nhttps://goolamabbas.github.io/writing/\n\nIf you’re curious, there are a few questions there you can give your own AI assistant. One of my favourites is “Take me somewhere unexpected”.\n\nI then asked Grok Bot to find a connection between two apparently unrelated pieces.\n\nIt paired a conversation I’d hosted with Shamir Allibhai about video editing with a guide I’d written about a bank customer waiting for a replacement card.\n\nWhat could the two possibly have in common?\n\nShamir explained that what we casually refer to as video editing actually involves ten different jobs.\n\nImagine filming an interview with three cameras. Someone has to synchronise all three recordings. Deciding which parts of the interview make for a compelling story is quite a different job.\n\nIn the banking example, a customer might be worried that their replacement card hasn’t arrived. Whether the bank has actually broken its promise to deliver it is a separate question.\n\nGrok Bot had spotted something common to both examples. We sometimes treat quite different problems as though they were one.\n\nI doubt I’d have thought of putting those two together myself.\n\nWhat made this little experiment particularly interesting to me was that I knew what I’d written and what I’d meant.\n\nI wonder how often I’ve accepted an AI assistant’s interpretation of someone else’s writing without asking it to show me where the author actually said that.",
+      "published": "2026-12-30T07:20:53+08:00",
+      "related": [
+        "425707935"
+      ],
+      "part_of": "425707935",
+      "parent_url": "https://substack.com/@goolamabbas/note/c-425707935",
+      "level": "direct",
+      "reading_minutes": 2,
+      "connections": [
+        {
+          "id": "425707935",
+          "label": "Original Note"
+        }
+      ]
+    },
+    {
+      "id": "425707935",
+      "format": "Note",
+      "title": "Had I really recommended nine things?",
+      "summary": "When I asked my AI assistant to show me the evidence, it withdrew all nine recommendations. I’d suggested following publications by RSS and listed six readers without endorsing any of them.",
+      "topics": [
+        "AI in practice"
+      ],
+      "people": [],
+      "url": "https://substack.com/@goolamabbas/note/c-425707935",
+      "text": "I recently discovered that I’d recommended nine things to my readers.\n\nAt least, that’s what one of my AI assistants told me.\n\nI’d asked it to create a searchable page of my Substack writing and the resources I’d curated. Among other things, I’d asked it to distinguish between things I’d recommended and things I’d simply referenced.\n\nIt came back with nine recommendations.\n\nI was curious. I asked it to show me the specific evidence from my writing that supported each recommendation.\n\nIt subsequently withdrew all nine.\n\nFor instance, I’d listed six free RSS readers for people who wanted to follow publications without subscribing by email.\n\nI’d recommended a way of keeping up with someone’s writing. I hadn’t recommended any particular RSS reader.\n\nAnother AI assistant, independently undertaking the same exercise, had concluded that I recommended a museum I’d never visited.\n\nSomething else has been bothering me since.\n\nBy explicitly asking my AI assistants to identify things I’d recommended, had I inadvertently encouraged them to find some?",
+      "published": "2026-12-30T07:20:10+08:00",
+      "related": [
+        "425708427",
+        "411971096",
+        "424756254"
+      ],
+      "reading_minutes": 1,
+      "connections": [
+        {
+          "id": "425708427",
+          "label": "My reply"
+        },
+        {
+          "id": "411971096",
+          "label": "Related Note"
+        },
+        {
+          "id": "424756254",
+          "label": "Related Note"
+        }
+      ]
+    },
     {
       "id": "424756896",
       "format": "Reply",
@@ -87,7 +149,8 @@
         "424756698",
         "424756896",
         "refik",
-        "422447849"
+        "422447849",
+        "425707935"
       ],
       "reading_minutes": 1,
       "connections": [
@@ -105,6 +168,10 @@
         },
         {
           "id": "422447849",
+          "label": "Related Note"
+        },
+        {
+          "id": "425707935",
           "label": "Related Note"
         }
       ],
@@ -698,13 +765,18 @@
       "text": "You can follow a writer without feeling obliged to read everything they write.\n\nThink of an RSS reader as a podcast app for writing — new posts from the writers you follow appear in one place, ready whenever you are.\n\nThat's my favourite thing about RSS: it separates the decision to follow someone from the obligation to keep up with every post. Keep email for the few writers you never want to miss, and pull the wider circle into an RSS reader. It lets you follow far more writers than you'd ever subscribe to by email, at your own pace rather than pushed into your inbox.\n\nIf you come across a Substack publication you like, add /feed to the end of its homepage address and paste it into an RSS reader.\n\nYou can organise writers into your own folders, browse by topic, or read everything in one chronological feed. You'll even catch web-only posts — like the Roundtables I publish here — merged right alongside regular essays.\n\nNow that I'm writing on Substack myself, Follow + RSS is honestly the best combination: click Follow here for short Notes, pull full posts into your RSS reader, and open either app whenever you feel like it. Nothing pushed to your inbox.\n\nMy publishing schedule doesn't need to become your reading schedule.",
       "published": "2026-12-14T06:49:26+08:00",
       "related": [
-        "411971550"
+        "411971550",
+        "425707935"
       ],
       "reading_minutes": 1,
       "connections": [
         {
           "id": "411971550",
           "label": "My reply"
+        },
+        {
+          "id": "425707935",
+          "label": "Related Note"
         }
       ]
     },
@@ -1440,10 +1512,10 @@
   ],
   "introduction": "Much of what I write starts with something I don’t understand. Sometimes I experiment with it. Sometimes I host a Roundtable, a recorded conversation with someone who knows the subject far better than I do. Occasionally, I go back years later to see what happened next.",
   "counts": {
-    "pieces": 27,
-    "replies": 11,
+    "pieces": 28,
+    "replies": 12,
     "transcripts": 3,
-    "total": 41
+    "total": 43
   },
   "collection": {
     "question": "When do you walk away from something you’ve worked hard on?",

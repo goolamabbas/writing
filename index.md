@@ -2,9 +2,9 @@
 
 Much of what I write starts with something I don’t understand. Sometimes I experiment with it. Sometimes I host a Roundtable, a recorded conversation with someone who knows the subject far better than I do. Occasionally, I go back years later to see what happened next.
 
-41 entries · 27 pieces, 11 replies and 3 edited transcripts.
+43 entries · 28 pieces, 12 replies and 3 edited transcripts.
 
-2026-12-29 · My Substack articles, transcripts, Notes and my replies on my Notes, plus selected guides and skills. Titles for Notes and replies are descriptive. A link is not evidence of endorsement. Dates are Hong Kong time. Undated guides and skills have no publication date in this snapshot.
+2026-12-30 · My Substack articles, transcripts, Notes and my replies on my Notes, plus selected guides and skills. Titles for Notes and replies are descriptive. A link is not evidence of endorsement. Dates are Hong Kong time. Undated guides and skills have no publication date in this snapshot.
 
 Approximate minutes for the Note or reply alone at 220 words per minute. Clips and recordings are separate. Roundtable time links are taken from the published articles. The recording date is separate from the article date.
 
@@ -72,6 +72,90 @@ Yusuf Goolamabbas · I wondered whether writing a difficult paragraph had helped
 
 ## Complete index
 
+### [Had I really recommended nine things?](https://substack.com/@goolamabbas/note/c-425707935)
+
+Note · 2026-12-30T07:20:10+08:00
+
+AI in practice
+
+About 1 min to read
+
+I recently discovered that I’d recommended nine things to my readers.
+
+At least, that’s what one of my AI assistants told me.
+
+I’d asked it to create a searchable page of my Substack writing and the resources I’d curated. Among other things, I’d asked it to distinguish between things I’d recommended and things I’d simply referenced.
+
+It came back with nine recommendations.
+
+I was curious. I asked it to show me the specific evidence from my writing that supported each recommendation.
+
+It subsequently withdrew all nine.
+
+For instance, I’d listed six free RSS readers for people who wanted to follow publications without subscribing by email.
+
+I’d recommended a way of keeping up with someone’s writing. I hadn’t recommended any particular RSS reader.
+
+Another AI assistant, independently undertaking the same exercise, had concluded that I recommended a museum I’d never visited.
+
+Something else has been bothering me since.
+
+By explicitly asking my AI assistants to identify things I’d recommended, had I inadvertently encouraged them to find some?
+
+- My reply · [What video editing and a delayed bank card have in common](https://substack.com/@goolamabbas/note/c-425708427)
+- Related Note · [How I keep up with writers without filling my inbox](https://substack.com/@goolamabbas/note/c-411971096)
+- Related Note · [DATALAND and the thinking brush](https://substack.com/@goolamabbas/note/c-424756254)
+
+#### [What video editing and a delayed bank card have in common](https://substack.com/@goolamabbas/note/c-425708427)
+
+Reply · 2026-12-30T07:20:53+08:00
+
+AI in practice · Refik Anadol · Shamir Allibhai
+
+[Reply to the Note](https://substack.com/@goolamabbas/note/c-425707935)
+
+About 2 min to read
+
+The two AI assistants were Grok Bot and Minds by Animoca Brands.
+
+The museum was Refik Anadol’s DATALAND in Los Angeles.
+
+In a reply to one of my Notes, I’d mentioned that I hadn’t visited the museum myself and shared two contrasting reviews from people who had.
+
+https://substack.com/@goolamabbas/note/c-424756896
+
+Minds had initially been unable to retrieve my replies. Once it figured out how to do so, it revised its interpretation.
+
+Somewhere along the way, I started wondering why I was making my AI assistants work so hard to discover what I’d written when I already knew what I’d published.
+
+So I put together an index that both people and AI assistants can explore.
+
+https://goolamabbas.github.io/writing/
+
+If you’re curious, there are a few questions there you can give your own AI assistant. One of my favourites is “Take me somewhere unexpected”.
+
+I then asked Grok Bot to find a connection between two apparently unrelated pieces.
+
+It paired a conversation I’d hosted with Shamir Allibhai about video editing with a guide I’d written about a bank customer waiting for a replacement card.
+
+What could the two possibly have in common?
+
+Shamir explained that what we casually refer to as video editing actually involves ten different jobs.
+
+Imagine filming an interview with three cameras. Someone has to synchronise all three recordings. Deciding which parts of the interview make for a compelling story is quite a different job.
+
+In the banking example, a customer might be worried that their replacement card hasn’t arrived. Whether the bank has actually broken its promise to deliver it is a separate question.
+
+Grok Bot had spotted something common to both examples. We sometimes treat quite different problems as though they were one.
+
+I doubt I’d have thought of putting those two together myself.
+
+What made this little experiment particularly interesting to me was that I knew what I’d written and what I’d meant.
+
+I wonder how often I’ve accepted an AI assistant’s interpretation of someone else’s writing without asking it to show me where the author actually said that.
+
+- Original Note · [Had I really recommended nine things?](https://substack.com/@goolamabbas/note/c-425707935)
+
 ### [DATALAND and the thinking brush](https://substack.com/@goolamabbas/note/c-424756254)
 
 Note · 2026-12-29T07:27:25+08:00
@@ -102,6 +186,7 @@ In my reply — I haven’t been to DATALAND. Two visitors came away with very d
 - My reply · [Two visitors, two different views of DATALAND](https://substack.com/@goolamabbas/note/c-424756896)
 - Watch the Roundtable · [Refik Anadol and the Thinking Brush](https://goolamabbas.substack.com/p/conviction-before-the-world-catches-up)
 - Related Note · [Why does Refik Anadol usually wear black?](https://substack.com/@goolamabbas/note/c-422447849)
+- Related Note · [Had I really recommended nine things?](https://substack.com/@goolamabbas/note/c-425707935)
 
 #### [The exhibition and the original Roundtable](https://substack.com/@goolamabbas/note/c-424756698)
 
@@ -504,6 +589,7 @@ Now that I'm writing on Substack myself, Follow + RSS is honestly the best combi
 My publishing schedule doesn't need to become your reading schedule.
 
 - My reply · [Where to find six RSS readers](https://substack.com/@goolamabbas/note/c-411971550)
+- Related Note · [Had I really recommended nine things?](https://substack.com/@goolamabbas/note/c-425707935)
 
 #### [Where to find six RSS readers](https://substack.com/@goolamabbas/note/c-411971550)
 
