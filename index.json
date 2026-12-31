@@ -5,6 +5,68 @@
   "scope": "My Substack articles, transcripts, Notes and my replies on my Notes, plus selected guides and skills. Titles for Notes and replies are descriptive. A link is not evidence of endorsement. Dates are Hong Kong time. Undated guides and skills have no publication date in this snapshot.",
   "items": [
     {
+      "id": "427055347",
+      "format": "Reply",
+      "title": "From Hollywood actors to a first birthday",
+      "summary": "I asked Tom about actors and their estates. He explained why we keep videos of our children’s first birthday parties.",
+      "topics": [
+        "Art & creativity",
+        "AI in practice"
+      ],
+      "people": [
+        "Tom Graham"
+      ],
+      "url": "https://substack.com/@goolamabbas/note/c-427055347",
+      "text": "What I found particularly interesting was that I’d asked Tom a question about Hollywood actors and their estates.\n\nWithin a couple of minutes, he was talking about why we keep videos of our children’s first birthday parties.\n\nI recently revisited our conversation and some of the developments in filmmaking since we spoke.\n\nWhose performance are we watching?\n\nhttps://goolamabbas.substack.com/p/whose-performance-are-we-watching",
+      "published": "2026-12-31T19:46:33+08:00",
+      "part_of": "427055032",
+      "parent_url": "https://substack.com/@goolamabbas/note/c-427055032",
+      "level": "direct",
+      "related": [
+        "427055032"
+      ],
+      "reading_minutes": 1,
+      "connections": [
+        {
+          "id": "427055032",
+          "label": "Original Note"
+        }
+      ]
+    },
+    {
+      "id": "427055032",
+      "format": "Note",
+      "title": "A recording and a new performance",
+      "summary": "Tom Graham explains why an actor might want to preserve a digital likeness yet refuse even their own estate permission to create a new performance after their death.",
+      "topics": [
+        "Art & creativity",
+        "AI in practice"
+      ],
+      "people": [
+        "Tom Graham"
+      ],
+      "url": "https://substack.com/@goolamabbas/note/c-427055032",
+      "text": "You have a video of someone you love who’s no longer alive.\n\nYou might play it occasionally just to hear their voice or watch them tell a familiar story again.\n\nHow would you feel about using that same recording to have them tell a story they’d never heard?\n\nWhen I spoke to Tom Graham, co-founder of Metaphysic, in December 2024, I asked him whether the actors he worked with were interested in a form of digital immortality.\n\nWith AI, they could potentially continue appearing in films long after they’d passed away.\n\nTom made a distinction I hadn’t considered when I asked the question.\n\nSomeone might be very interested in preserving a digital record of how they looked, moved and sounded, while wanting to make absolutely sure that nobody, including their own estate, could use it to create a new performance.\n\nI found myself wondering where I’d draw that line for myself.",
+      "published": "2026-12-31T19:45:57+08:00",
+      "clip_seconds": 58,
+      "clip_source": "https://youtu.be/KqJ5vdNgEeo?t=2733",
+      "related": [
+        "427055347",
+        "tom-graham"
+      ],
+      "reading_minutes": 1,
+      "connections": [
+        {
+          "id": "427055347",
+          "label": "My reply"
+        },
+        {
+          "id": "tom-graham",
+          "label": "Watch the Roundtable"
+        }
+      ]
+    },
+    {
       "topics": [
         "Art & creativity",
         "AI in practice"
@@ -19,7 +81,8 @@
       "url": "https://goolamabbas.substack.com/p/whose-performance-are-we-watching",
       "published": "2026-12-31T18:05:49+08:00",
       "related": [
-        "tom-graham-transcript"
+        "tom-graham-transcript",
+        "427055032"
       ],
       "recording": {
         "via": "https://goolamabbas.substack.com/p/whose-performance-are-we-watching",
@@ -56,6 +119,12 @@
             "url": "https://youtu.be/KqJ5vdNgEeo?t=2660"
           },
           {
+            "seconds": 2733,
+            "time": "45:33",
+            "topic": "Why keep a likeness if nobody can use it to perform?",
+            "url": "https://youtu.be/KqJ5vdNgEeo?t=2733"
+          },
+          {
             "seconds": 2890,
             "time": "48:10",
             "topic": "The audience asks about the Oscars",
@@ -85,6 +154,10 @@
         {
           "id": "tom-graham-transcript",
           "label": "Read the transcript"
+        },
+        {
+          "id": "427055032",
+          "label": "Related Note"
         }
       ]
     },
@@ -1704,10 +1777,10 @@
   ],
   "introduction": "Much of what I write starts with something I don’t understand. Sometimes I experiment with it. Sometimes I host a Roundtable, a recorded conversation with someone who knows the subject far better than I do. Occasionally, I go back years later to see what happened next.",
   "counts": {
-    "pieces": 30,
-    "replies": 13,
+    "pieces": 31,
+    "replies": 14,
     "transcripts": 4,
-    "total": 47
+    "total": 49
   },
   "collection": {
     "question": "When do you walk away from something you’ve worked hard on?",

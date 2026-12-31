@@ -2,7 +2,7 @@
 
 Much of what I write starts with something I don’t understand. Sometimes I experiment with it. Sometimes I host a Roundtable, a recorded conversation with someone who knows the subject far better than I do. Occasionally, I go back years later to see what happened next.
 
-47 entries · 30 pieces, 13 replies and 4 edited transcripts.
+49 entries · 31 pieces, 14 replies and 4 edited transcripts.
 
 2026-12-31 · My Substack articles, transcripts, Notes and my replies on my Notes, plus selected guides and skills. Titles for Notes and replies are descriptive. A link is not evidence of endorsement. Dates are Hong Kong time. Undated guides and skills have no publication date in this snapshot.
 
@@ -84,6 +84,59 @@ Yusuf Goolamabbas · I wondered whether writing a difficult paragraph had helped
 
 ## Complete index
 
+### [A recording and a new performance](https://substack.com/@goolamabbas/note/c-427055032)
+
+Note · 2026-12-31T19:45:57+08:00
+
+Art & creativity · AI in practice · Tom Graham
+
+58 second clip
+
+About 1 min to read
+
+You have a video of someone you love who’s no longer alive.
+
+You might play it occasionally just to hear their voice or watch them tell a familiar story again.
+
+How would you feel about using that same recording to have them tell a story they’d never heard?
+
+When I spoke to Tom Graham, co-founder of Metaphysic, in December 2024, I asked him whether the actors he worked with were interested in a form of digital immortality.
+
+With AI, they could potentially continue appearing in films long after they’d passed away.
+
+Tom made a distinction I hadn’t considered when I asked the question.
+
+Someone might be very interested in preserving a digital record of how they looked, moved and sounded, while wanting to make absolutely sure that nobody, including their own estate, could use it to create a new performance.
+
+I found myself wondering where I’d draw that line for myself.
+
+**In the clip** · Tom Graham explains why an actor might want to preserve a digital likeness yet refuse even their own estate permission to create a new performance after their death. [Watch from 45:33](https://youtu.be/KqJ5vdNgEeo?t=2733)
+
+- My reply · [From Hollywood actors to a first birthday](https://substack.com/@goolamabbas/note/c-427055347)
+- Watch the Roundtable · [Whose performance are we watching?](https://goolamabbas.substack.com/p/whose-performance-are-we-watching)
+
+#### [From Hollywood actors to a first birthday](https://substack.com/@goolamabbas/note/c-427055347)
+
+Reply · 2026-12-31T19:46:33+08:00
+
+Art & creativity · AI in practice · Tom Graham
+
+[Reply to the Note](https://substack.com/@goolamabbas/note/c-427055032)
+
+About 1 min to read
+
+What I found particularly interesting was that I’d asked Tom a question about Hollywood actors and their estates.
+
+Within a couple of minutes, he was talking about why we keep videos of our children’s first birthday parties.
+
+I recently revisited our conversation and some of the developments in filmmaking since we spoke.
+
+Whose performance are we watching?
+
+https://goolamabbas.substack.com/p/whose-performance-are-we-watching
+
+- Original Note · [A recording and a new performance](https://substack.com/@goolamabbas/note/c-427055032)
+
 ### [Whose performance are we watching?](https://goolamabbas.substack.com/p/whose-performance-are-we-watching)
 
 Roundtable · 2026-12-31T18:05:49+08:00
@@ -99,12 +152,14 @@ Recorded 2024-12-16
 - [09:20 What could the actors see?](https://youtu.be/KqJ5vdNgEeo?t=560)
 - [12:26 How Tom Hanks saw his younger self](https://youtu.be/KqJ5vdNgEeo?t=746)
 - [44:20 Preserving a likeness and consenting to a new performance](https://youtu.be/KqJ5vdNgEeo?t=2660)
+- [45:33 Why keep a likeness if nobody can use it to perform?](https://youtu.be/KqJ5vdNgEeo?t=2733)
 - [48:10 The audience asks about the Oscars](https://youtu.be/KqJ5vdNgEeo?t=2890)
 - [49:51 Two performers share a role](https://youtu.be/KqJ5vdNgEeo?t=2991)
 - [52:16 Realism and control](https://youtu.be/KqJ5vdNgEeo?t=3136)
 - [54:24 What might a filmmaker lose working alone?](https://youtu.be/KqJ5vdNgEeo?t=3264)
 
 - Read the transcript · [Tom Graham](https://goolamabbas.substack.com/p/edited-transcript-tom-graham)
+- Related Note · [A recording and a new performance](https://substack.com/@goolamabbas/note/c-427055032)
 
 #### [Tom Graham](https://goolamabbas.substack.com/p/edited-transcript-tom-graham)
 
