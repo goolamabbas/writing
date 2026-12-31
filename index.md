@@ -10,6 +10,18 @@ Approximate minutes for the Note or reply alone at 220 words per minute. Clips a
 
 ## Where to start
 
+### What happens when Tom Hanks sees himself at 25?
+
+On the set of Here, director Robert Zemeckis had two monitors. One showed what the camera saw. The other showed Tom Hanks and Robin Wright decades younger.
+
+Between takes, Hanks could watch his performance on that younger face. Kevin Baillie, the film’s visual effects supervisor, recalled his reaction.
+
+“I’m overacting my youth.”
+
+Tom Graham co-founded Metaphysic, the company behind the effect. As he pointed out in our Roundtable, Hanks still had to get up off the sofa like a 17-year-old.
+
+[Whose performance are we watching?](https://goolamabbas.substack.com/p/whose-performance-are-we-watching) · [Tom Graham](https://goolamabbas.substack.com/p/edited-transcript-tom-graham)
+
 ### Are they walking or dancing?
 
 I can’t quite decide.
