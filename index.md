@@ -2,7 +2,7 @@
 
 Much of what I write starts with something I don’t understand. Sometimes I experiment with it. Sometimes I host a Roundtable, a recorded conversation with someone who knows the subject far better than I do. Occasionally, I go back years later to see what happened next.
 
-45 entries · 29 pieces, 13 replies and 3 edited transcripts.
+47 entries · 30 pieces, 13 replies and 4 edited transcripts.
 
 2026-12-31 · My Substack articles, transcripts, Notes and my replies on my Notes, plus selected guides and skills. Titles for Notes and replies are descriptive. A link is not evidence of endorsement. Dates are Hong Kong time. Undated guides and skills have no publication date in this snapshot.
 
@@ -71,6 +71,38 @@ Shamir Allibhai · Shamir saw why people might want to check whether a recording
 Yusuf Goolamabbas · I wondered whether writing a difficult paragraph had helped me understand the subject well enough to leave the paragraph out. [Would I still write that paragraph?](https://substack.com/@goolamabbas/note/c-423819036)
 
 ## Complete index
+
+### [Whose performance are we watching?](https://goolamabbas.substack.com/p/whose-performance-are-we-watching)
+
+Roundtable · 2026-12-31T18:05:49+08:00
+
+Art & creativity · AI in practice · Tom Graham
+
+Tom Hanks could watch a younger version of himself between takes and see that he was overacting his youth. Tom Graham and I also discuss who might get the Oscar if two actors shared a performance.
+
+Recorded 2024-12-16
+
+- [00:59 Working in Hong Kong](https://youtu.be/KqJ5vdNgEeo?t=59)
+- [08:14 Why make films to develop software?](https://youtu.be/KqJ5vdNgEeo?t=494)
+- [09:20 What could the actors see?](https://youtu.be/KqJ5vdNgEeo?t=560)
+- [12:26 How Tom Hanks saw his younger self](https://youtu.be/KqJ5vdNgEeo?t=746)
+- [44:20 Preserving a likeness and consenting to a new performance](https://youtu.be/KqJ5vdNgEeo?t=2660)
+- [48:10 The audience asks about the Oscars](https://youtu.be/KqJ5vdNgEeo?t=2890)
+- [49:51 Two performers share a role](https://youtu.be/KqJ5vdNgEeo?t=2991)
+- [52:16 Realism and control](https://youtu.be/KqJ5vdNgEeo?t=3136)
+- [54:24 What might a filmmaker lose working alone?](https://youtu.be/KqJ5vdNgEeo?t=3264)
+
+- Read the transcript · [Tom Graham](https://goolamabbas.substack.com/p/edited-transcript-tom-graham)
+
+#### [Tom Graham](https://goolamabbas.substack.com/p/edited-transcript-tom-graham)
+
+Transcript · 2026-12-31T17:59:01+08:00
+
+Art & creativity · AI in practice · Tom Graham
+
+Tom explains why Metaphysic made films to develop its software. Directors needed to change one detail while keeping everything else they liked about a shot. The transcript links to 14 chapters in the recording.
+
+- Original Roundtable · [Whose performance are we watching?](https://goolamabbas.substack.com/p/whose-performance-are-we-watching)
 
 ### [What did everybody miss?](https://substack.com/@goolamabbas/note/c-426799158)
 

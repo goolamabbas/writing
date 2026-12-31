@@ -5,6 +5,115 @@
   "scope": "My Substack articles, transcripts, Notes and my replies on my Notes, plus selected guides and skills. Titles for Notes and replies are descriptive. A link is not evidence of endorsement. Dates are Hong Kong time. Undated guides and skills have no publication date in this snapshot.",
   "items": [
     {
+      "topics": [
+        "Art & creativity",
+        "AI in practice"
+      ],
+      "people": [
+        "Tom Graham"
+      ],
+      "id": "tom-graham",
+      "format": "Roundtable",
+      "title": "Whose performance are we watching?",
+      "summary": "Tom Hanks could watch a younger version of himself between takes and see that he was overacting his youth. Tom Graham and I also discuss who might get the Oscar if two actors shared a performance.",
+      "url": "https://goolamabbas.substack.com/p/whose-performance-are-we-watching",
+      "published": "2026-12-31T18:05:49+08:00",
+      "related": [
+        "tom-graham-transcript"
+      ],
+      "recording": {
+        "via": "https://goolamabbas.substack.com/p/whose-performance-are-we-watching",
+        "recorded": "2024-12-16",
+        "moments": [
+          {
+            "seconds": 59,
+            "time": "00:59",
+            "topic": "Working in Hong Kong",
+            "url": "https://youtu.be/KqJ5vdNgEeo?t=59"
+          },
+          {
+            "seconds": 494,
+            "time": "08:14",
+            "topic": "Why make films to develop software?",
+            "url": "https://youtu.be/KqJ5vdNgEeo?t=494"
+          },
+          {
+            "seconds": 560,
+            "time": "09:20",
+            "topic": "What could the actors see?",
+            "url": "https://youtu.be/KqJ5vdNgEeo?t=560"
+          },
+          {
+            "seconds": 746,
+            "time": "12:26",
+            "topic": "How Tom Hanks saw his younger self",
+            "url": "https://youtu.be/KqJ5vdNgEeo?t=746"
+          },
+          {
+            "seconds": 2660,
+            "time": "44:20",
+            "topic": "Preserving a likeness and consenting to a new performance",
+            "url": "https://youtu.be/KqJ5vdNgEeo?t=2660"
+          },
+          {
+            "seconds": 2890,
+            "time": "48:10",
+            "topic": "The audience asks about the Oscars",
+            "url": "https://youtu.be/KqJ5vdNgEeo?t=2890"
+          },
+          {
+            "seconds": 2991,
+            "time": "49:51",
+            "topic": "Two performers share a role",
+            "url": "https://youtu.be/KqJ5vdNgEeo?t=2991"
+          },
+          {
+            "seconds": 3136,
+            "time": "52:16",
+            "topic": "Realism and control",
+            "url": "https://youtu.be/KqJ5vdNgEeo?t=3136"
+          },
+          {
+            "seconds": 3264,
+            "time": "54:24",
+            "topic": "What might a filmmaker lose working alone?",
+            "url": "https://youtu.be/KqJ5vdNgEeo?t=3264"
+          }
+        ]
+      },
+      "connections": [
+        {
+          "id": "tom-graham-transcript",
+          "label": "Read the transcript"
+        }
+      ]
+    },
+    {
+      "topics": [
+        "Art & creativity",
+        "AI in practice"
+      ],
+      "people": [
+        "Tom Graham"
+      ],
+      "id": "tom-graham-transcript",
+      "format": "Transcript",
+      "title": "Tom Graham",
+      "summary": "Tom explains why Metaphysic made films to develop its software. Directors needed to change one detail while keeping everything else they liked about a shot. The transcript links to 14 chapters in the recording.",
+      "url": "https://goolamabbas.substack.com/p/edited-transcript-tom-graham",
+      "published": "2026-12-31T17:59:01+08:00",
+      "related": [
+        "tom-graham"
+      ],
+      "part_of": "tom-graham",
+      "connections": [
+        {
+          "id": "tom-graham",
+          "label": "Original Roundtable"
+        }
+      ]
+    },
+    {
       "id": "426799414",
       "format": "Reply",
       "title": "Which Saturdays would the bakery have to cover?",
@@ -1587,10 +1696,10 @@
   ],
   "introduction": "Much of what I write starts with something I don’t understand. Sometimes I experiment with it. Sometimes I host a Roundtable, a recorded conversation with someone who knows the subject far better than I do. Occasionally, I go back years later to see what happened next.",
   "counts": {
-    "pieces": 29,
+    "pieces": 30,
     "replies": 13,
-    "transcripts": 3,
-    "total": 45
+    "transcripts": 4,
+    "total": 47
   },
   "collection": {
     "question": "When do you walk away from something you’ve worked hard on?",
