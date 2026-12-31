@@ -1,9 +1,74 @@
 {
   "author": "Yusuf Goolamabbas",
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "timezone": "Asia/Hong_Kong",
   "scope": "My Substack articles, transcripts, Notes and my replies on my Notes, plus selected guides and skills. Titles for Notes and replies are descriptive. A link is not evidence of endorsement. Dates are Hong Kong time. Undated guides and skills have no publication date in this snapshot.",
   "items": [
+    {
+      "id": "426799414",
+      "format": "Reply",
+      "title": "Which Saturdays would the bakery have to cover?",
+      "summary": "Five advisers debated whether a bakery could supply a hotel and run its Saturday market stall. A reviewer spotted the missing dates. Until we knew when the hotel contract started and ended, we couldn’t tell whether the commitments overlapped.",
+      "topics": [
+        "Decisions",
+        "AI in practice"
+      ],
+      "people": [
+        "Ole Lehmann"
+      ],
+      "url": "https://substack.com/@goolamabbas/note/c-426799414",
+      "published": "2026-12-31T10:48:18+08:00",
+      "text": "So what did all five advisers miss?\n\nIn one of my experiments, a fictional bakery had been offered a six-month contract to supply a hotel with bread and croissants three mornings a week.\n\nOne of those mornings was Saturday.\n\nThe bakery also ran a stall at a farmers’ market every Saturday from May to October.\n\nThere was considerable discussion about whether the bakery could handle the additional work on Saturdays.\n\nOne of the reviewers pointed out that none of the five advisers had asked a rather elementary question.\n\nWhen did the six-month contract actually start and end?\n\nWe didn’t know how many Saturdays, if any, the two commitments would overlap.\n\nI found that fascinating.\n\nIncidentally, the five advisers, five reviewers and the chair can all be the same AI model, working in separate sessions.\n\nI’ve adapted Ole Lehmann’s approach into an open-source skill called LLM Council.\n\nYou can explore the entire bakery experiment, including the individual answers and reviews, without installing anything.\n\nhttps://goolamabbas.github.io/portable-llm-council/",
+      "related": [
+        "426799158"
+      ],
+      "part_of": "426799158",
+      "parent_url": "https://substack.com/@goolamabbas/note/c-426799158",
+      "level": "direct",
+      "reading_minutes": 1,
+      "connections": [
+        {
+          "id": "426799158",
+          "label": "Original Note"
+        }
+      ]
+    },
+    {
+      "id": "426799158",
+      "format": "Note",
+      "title": "What did everybody miss?",
+      "summary": "When five advisers disagree, I’m tempted to decide who made the strongest case. A question from Ole Lehmann’s approach to AI reviews works just as well with people. What might all five have overlooked?",
+      "topics": [
+        "Decisions",
+        "AI in practice"
+      ],
+      "people": [
+        "Ole Lehmann"
+      ],
+      "url": "https://substack.com/@goolamabbas/note/c-426799158",
+      "published": "2026-12-31T10:47:47+08:00",
+      "text": "What did everybody miss?\n\nImagine you’ve asked five people whose judgement you respect for advice on a decision.\n\nThree favour one course of action. Two favour another.\n\nYou might spend considerable time examining their respective arguments, trying to decide whose reasoning you find most persuasive.\n\nBut how often would you ask yourself what all five of them might have overlooked?\n\nI came across an interesting approach to this problem in Ole Lehmann’s work.\n\nFive AI advisers examine the same decision from five different points of view. Five reviewers independently examine their answers, without knowing which adviser wrote which one.\n\nEach reviewer is asked the same three questions.\n\n• Which answer makes the strongest case?\n\n• Where is the weakest assumption or mistake?\n\n• What did all five advisers miss?\n\nIt’s that third question that particularly interests me.\n\nI think it’s worth asking even when there isn’t an AI involved.",
+      "related": [
+        "426799414",
+        "council-guide",
+        "council"
+      ],
+      "reading_minutes": 1,
+      "connections": [
+        {
+          "id": "426799414",
+          "label": "My reply"
+        },
+        {
+          "id": "council-guide",
+          "label": "Explore the guide"
+        },
+        {
+          "id": "council",
+          "label": "Read the essay"
+        }
+      ]
+    },
     {
       "id": "425708427",
       "format": "Reply",
@@ -576,7 +641,8 @@
       "published": "2026-12-22T19:46:06+08:00",
       "related": [
         "council-guide",
-        "council-skill"
+        "council-skill",
+        "426799158"
       ],
       "image": {
         "src": "art/council.png",
@@ -590,6 +656,10 @@
         {
           "id": "council-skill",
           "label": "Get the skill"
+        },
+        {
+          "id": "426799158",
+          "label": "Related Note"
         }
       ]
     },
@@ -1297,7 +1367,8 @@
       "url": "https://goolamabbas.github.io/portable-llm-council/",
       "related": [
         "council",
-        "council-skill"
+        "council-skill",
+        "426799158"
       ],
       "try": "Start with the questions in the guide. You can try a second perspective in a chat you already use.",
       "connections": [
@@ -1308,6 +1379,10 @@
         {
           "id": "council-skill",
           "label": "Get the skill"
+        },
+        {
+          "id": "426799158",
+          "label": "Related Note"
         }
       ]
     },
@@ -1512,10 +1587,10 @@
   ],
   "introduction": "Much of what I write starts with something I don’t understand. Sometimes I experiment with it. Sometimes I host a Roundtable, a recorded conversation with someone who knows the subject far better than I do. Occasionally, I go back years later to see what happened next.",
   "counts": {
-    "pieces": 28,
-    "replies": 12,
+    "pieces": 29,
+    "replies": 13,
     "transcripts": 3,
-    "total": 43
+    "total": 45
   },
   "collection": {
     "question": "When do you walk away from something you’ve worked hard on?",

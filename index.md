@@ -2,9 +2,9 @@
 
 Much of what I write starts with something I don’t understand. Sometimes I experiment with it. Sometimes I host a Roundtable, a recorded conversation with someone who knows the subject far better than I do. Occasionally, I go back years later to see what happened next.
 
-43 entries · 28 pieces, 12 replies and 3 edited transcripts.
+45 entries · 29 pieces, 13 replies and 3 edited transcripts.
 
-2026-12-30 · My Substack articles, transcripts, Notes and my replies on my Notes, plus selected guides and skills. Titles for Notes and replies are descriptive. A link is not evidence of endorsement. Dates are Hong Kong time. Undated guides and skills have no publication date in this snapshot.
+2026-12-31 · My Substack articles, transcripts, Notes and my replies on my Notes, plus selected guides and skills. Titles for Notes and replies are descriptive. A link is not evidence of endorsement. Dates are Hong Kong time. Undated guides and skills have no publication date in this snapshot.
 
 Approximate minutes for the Note or reply alone at 220 words per minute. Clips and recordings are separate. Roundtable time links are taken from the published articles. The recording date is separate from the article date.
 
@@ -71,6 +71,82 @@ Shamir Allibhai · Shamir saw why people might want to check whether a recording
 Yusuf Goolamabbas · I wondered whether writing a difficult paragraph had helped me understand the subject well enough to leave the paragraph out. [Would I still write that paragraph?](https://substack.com/@goolamabbas/note/c-423819036)
 
 ## Complete index
+
+### [What did everybody miss?](https://substack.com/@goolamabbas/note/c-426799158)
+
+Note · 2026-12-31T10:47:47+08:00
+
+Decisions · AI in practice · Ole Lehmann
+
+About 1 min to read
+
+What did everybody miss?
+
+Imagine you’ve asked five people whose judgement you respect for advice on a decision.
+
+Three favour one course of action. Two favour another.
+
+You might spend considerable time examining their respective arguments, trying to decide whose reasoning you find most persuasive.
+
+But how often would you ask yourself what all five of them might have overlooked?
+
+I came across an interesting approach to this problem in Ole Lehmann’s work.
+
+Five AI advisers examine the same decision from five different points of view. Five reviewers independently examine their answers, without knowing which adviser wrote which one.
+
+Each reviewer is asked the same three questions.
+
+• Which answer makes the strongest case?
+
+• Where is the weakest assumption or mistake?
+
+• What did all five advisers miss?
+
+It’s that third question that particularly interests me.
+
+I think it’s worth asking even when there isn’t an AI involved.
+
+- My reply · [Which Saturdays would the bakery have to cover?](https://substack.com/@goolamabbas/note/c-426799414)
+- Explore the guide · [Portable LLM Council](https://goolamabbas.github.io/portable-llm-council/)
+- Read the essay · [How I discovered a way to look at a decision from five different points of view using the same AI](https://goolamabbas.substack.com/p/how-i-discovered-a-way-to-look-at)
+
+#### [Which Saturdays would the bakery have to cover?](https://substack.com/@goolamabbas/note/c-426799414)
+
+Reply · 2026-12-31T10:48:18+08:00
+
+Decisions · AI in practice · Ole Lehmann
+
+[Reply to the Note](https://substack.com/@goolamabbas/note/c-426799158)
+
+About 1 min to read
+
+So what did all five advisers miss?
+
+In one of my experiments, a fictional bakery had been offered a six-month contract to supply a hotel with bread and croissants three mornings a week.
+
+One of those mornings was Saturday.
+
+The bakery also ran a stall at a farmers’ market every Saturday from May to October.
+
+There was considerable discussion about whether the bakery could handle the additional work on Saturdays.
+
+One of the reviewers pointed out that none of the five advisers had asked a rather elementary question.
+
+When did the six-month contract actually start and end?
+
+We didn’t know how many Saturdays, if any, the two commitments would overlap.
+
+I found that fascinating.
+
+Incidentally, the five advisers, five reviewers and the chair can all be the same AI model, working in separate sessions.
+
+I’ve adapted Ole Lehmann’s approach into an open-source skill called LLM Council.
+
+You can explore the entire bakery experiment, including the individual answers and reviews, without installing anything.
+
+https://goolamabbas.github.io/portable-llm-council/
+
+- Original Note · [What did everybody miss?](https://substack.com/@goolamabbas/note/c-426799158)
 
 ### [Had I really recommended nine things?](https://substack.com/@goolamabbas/note/c-425707935)
 
@@ -464,6 +540,7 @@ What might a single answer leave out? I tried getting the same AI to examine a d
 
 - Explore the guide · [Portable LLM Council](https://goolamabbas.github.io/portable-llm-council/)
 - Get the skill · [Portable LLM Council](https://github.com/goolamabbas/portable-llm-council/tree/main/llm-council)
+- Related Note · [What did everybody miss?](https://substack.com/@goolamabbas/note/c-426799158)
 
 ### [This Week in All Things AI - Week 51-2026](https://goolamabbas.substack.com/p/this-week-in-all-things-ai-week-51)
 
@@ -872,6 +949,7 @@ Start with the questions in the guide. You can try a second perspective in a cha
 
 - Read the essay · [How I discovered a way to look at a decision from five different points of view using the same AI](https://goolamabbas.substack.com/p/how-i-discovered-a-way-to-look-at)
 - Get the skill · [Portable LLM Council](https://github.com/goolamabbas/portable-llm-council/tree/main/llm-council)
+- Related Note · [What did everybody miss?](https://substack.com/@goolamabbas/note/c-426799158)
 
 ### [Understanding Decision Models](https://goolamabbas.github.io/understanding-decision-models/)
 
