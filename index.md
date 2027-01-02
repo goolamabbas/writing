@@ -1,10 +1,12 @@
 # Yusuf Goolamabbas · Writing and resources
 
-Much of what I write starts with something I don’t understand. Sometimes I experiment with it. Sometimes I host a Roundtable, a recorded conversation with someone who knows the subject far better than I do. Occasionally, I go back years later to see what happened next.
+I write on Substack about things I’m curious about, experiments I’ve run and conversations I’ve had with people whose work I find interesting. I built this index to make it easier for you and your AI assistant to explore my writing.
+
+Visit my Substack at https://goolamabbas.substack.com/
 
 49 entries · 31 pieces, 14 replies and 4 edited transcripts.
 
-2026-12-31 · My Substack articles, transcripts, Notes and my replies on my Notes, plus selected guides and skills. Titles for Notes and replies are descriptive. A link is not evidence of endorsement. Dates are Hong Kong time. Undated guides and skills have no publication date in this snapshot.
+2027-01-02 · My Substack articles, transcripts, Notes and my replies on my Notes, plus selected guides and skills. Titles for Notes and replies are descriptive. A link is not evidence of endorsement. Dates are Hong Kong time. Undated guides and skills have no publication date in this snapshot.
 
 Approximate minutes for the Note or reply alone at 220 words per minute. Clips and recordings are separate. Roundtable time links are taken from the published articles. The recording date is separate from the article date.
 

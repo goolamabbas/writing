@@ -1,6 +1,6 @@
 {
   "author": "Yusuf Goolamabbas",
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-02",
   "timezone": "Asia/Hong_Kong",
   "scope": "My Substack articles, transcripts, Notes and my replies on my Notes, plus selected guides and skills. Titles for Notes and replies are descriptive. A link is not evidence of endorsement. Dates are Hong Kong time. Undated guides and skills have no publication date in this snapshot.",
   "items": [
@@ -1775,7 +1775,7 @@
       "alternative": "council-guide"
     }
   ],
-  "introduction": "Much of what I write starts with something I don’t understand. Sometimes I experiment with it. Sometimes I host a Roundtable, a recorded conversation with someone who knows the subject far better than I do. Occasionally, I go back years later to see what happened next.",
+  "introduction": "I write on Substack about things I’m curious about, experiments I’ve run and conversations I’ve had with people whose work I find interesting. I built this index to make it easier for you and your AI assistant to explore my writing.\n\nVisit my Substack at https://goolamabbas.substack.com/",
   "counts": {
     "pieces": 31,
     "replies": 14,
