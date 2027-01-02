@@ -4,7 +4,7 @@ I write on Substack about things I’m curious about, experiments I’ve run and
 
 Visit my Substack at https://goolamabbas.substack.com/
 
-49 entries · 31 pieces, 14 replies and 4 edited transcripts.
+51 entries · 32 pieces, 14 replies and 5 edited transcripts.
 
 2027-01-02 · My Substack articles, transcripts, Notes and my replies on my Notes, plus selected guides and skills. Titles for Notes and replies are descriptive. A link is not evidence of endorsement. Dates are Hong Kong time. Undated guides and skills have no publication date in this snapshot.
 
@@ -85,6 +85,38 @@ Shamir Allibhai · Shamir saw why people might want to check whether a recording
 Yusuf Goolamabbas · I wondered whether writing a difficult paragraph had helped me understand the subject well enough to leave the paragraph out. [Would I still write that paragraph?](https://substack.com/@goolamabbas/note/c-423819036)
 
 ## Complete index
+
+### [Who introduced you to the music you love?](https://goolamabbas.substack.com/p/who-introduced-you-to-the-music-you)
+
+Roundtable · 2027-01-02T22:04:03+08:00
+
+Art & creativity · AI in practice · Richie Hawtin · Inder Phull
+
+Richie Hawtin can mix four records while playing a drum machine. You might listen to every record on his playlist and never find the ten seconds you loved because they only came together in his performance.
+
+Recorded 2023-07-12
+
+- [03:57 A computer, a drum machine and a studio](https://youtu.be/lPPJ7fGigZc?t=237)
+- [11:17 What makes someone a DJ?](https://youtu.be/lPPJ7fGigZc?t=677)
+- [17:14 Who gets paid for five or ten seconds?](https://youtu.be/lPPJ7fGigZc?t=1034)
+- [24:54 When a machine can copy your sound](https://youtu.be/lPPJ7fGigZc?t=1494)
+- [31:23 Who decides what happens next?](https://youtu.be/lPPJ7fGigZc?t=1883)
+- [36:03 When independent labels work together](https://youtu.be/lPPJ7fGigZc?t=2163)
+- [40:18 The artists who could take part](https://youtu.be/lPPJ7fGigZc?t=2418)
+- [45:29 From an album sleeve to a Prada show](https://youtu.be/lPPJ7fGigZc?t=2729)
+- [52:14 Too many records in the crate](https://youtu.be/lPPJ7fGigZc?t=3134)
+
+- Read the transcript · [Richie Hawtin](https://goolamabbas.substack.com/p/edited-transcript-richie-hawtin)
+
+#### [Richie Hawtin](https://goolamabbas.substack.com/p/edited-transcript-richie-hawtin)
+
+Transcript · 2027-01-02T21:59:48+08:00
+
+Art & creativity · AI in practice · Richie Hawtin · Inder Phull
+
+Richie explains why he still gets nervous before a set. He might know the first or last record, but the people in the room influence what he plays in between. Nine chapters link to the recording.
+
+- Original Roundtable · [Who introduced you to the music you love?](https://goolamabbas.substack.com/p/who-introduced-you-to-the-music-you)
 
 ### [A recording and a new performance](https://substack.com/@goolamabbas/note/c-427055032)
 

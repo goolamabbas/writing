@@ -5,6 +5,117 @@
   "scope": "My Substack articles, transcripts, Notes and my replies on my Notes, plus selected guides and skills. Titles for Notes and replies are descriptive. A link is not evidence of endorsement. Dates are Hong Kong time. Undated guides and skills have no publication date in this snapshot.",
   "items": [
     {
+      "topics": [
+        "Art & creativity",
+        "AI in practice"
+      ],
+      "people": [
+        "Richie Hawtin",
+        "Inder Phull"
+      ],
+      "id": "richie-hawtin",
+      "format": "Roundtable",
+      "title": "Who introduced you to the music you love?",
+      "summary": "Richie Hawtin can mix four records while playing a drum machine. You might listen to every record on his playlist and never find the ten seconds you loved because they only came together in his performance.",
+      "url": "https://goolamabbas.substack.com/p/who-introduced-you-to-the-music-you",
+      "published": "2027-01-02T22:04:03+08:00",
+      "related": [
+        "richie-hawtin-transcript"
+      ],
+      "recording": {
+        "via": "https://goolamabbas.substack.com/p/who-introduced-you-to-the-music-you",
+        "recorded": "2023-07-12",
+        "moments": [
+          {
+            "seconds": 237,
+            "time": "03:57",
+            "topic": "A computer, a drum machine and a studio",
+            "url": "https://youtu.be/lPPJ7fGigZc?t=237"
+          },
+          {
+            "seconds": 677,
+            "time": "11:17",
+            "topic": "What makes someone a DJ?",
+            "url": "https://youtu.be/lPPJ7fGigZc?t=677"
+          },
+          {
+            "seconds": 1034,
+            "time": "17:14",
+            "topic": "Who gets paid for five or ten seconds?",
+            "url": "https://youtu.be/lPPJ7fGigZc?t=1034"
+          },
+          {
+            "seconds": 1494,
+            "time": "24:54",
+            "topic": "When a machine can copy your sound",
+            "url": "https://youtu.be/lPPJ7fGigZc?t=1494"
+          },
+          {
+            "seconds": 1883,
+            "time": "31:23",
+            "topic": "Who decides what happens next?",
+            "url": "https://youtu.be/lPPJ7fGigZc?t=1883"
+          },
+          {
+            "seconds": 2163,
+            "time": "36:03",
+            "topic": "When independent labels work together",
+            "url": "https://youtu.be/lPPJ7fGigZc?t=2163"
+          },
+          {
+            "seconds": 2418,
+            "time": "40:18",
+            "topic": "The artists who could take part",
+            "url": "https://youtu.be/lPPJ7fGigZc?t=2418"
+          },
+          {
+            "seconds": 2729,
+            "time": "45:29",
+            "topic": "From an album sleeve to a Prada show",
+            "url": "https://youtu.be/lPPJ7fGigZc?t=2729"
+          },
+          {
+            "seconds": 3134,
+            "time": "52:14",
+            "topic": "Too many records in the crate",
+            "url": "https://youtu.be/lPPJ7fGigZc?t=3134"
+          }
+        ]
+      },
+      "connections": [
+        {
+          "id": "richie-hawtin-transcript",
+          "label": "Read the transcript"
+        }
+      ]
+    },
+    {
+      "topics": [
+        "Art & creativity",
+        "AI in practice"
+      ],
+      "people": [
+        "Richie Hawtin",
+        "Inder Phull"
+      ],
+      "id": "richie-hawtin-transcript",
+      "format": "Transcript",
+      "title": "Richie Hawtin",
+      "summary": "Richie explains why he still gets nervous before a set. He might know the first or last record, but the people in the room influence what he plays in between. Nine chapters link to the recording.",
+      "url": "https://goolamabbas.substack.com/p/edited-transcript-richie-hawtin",
+      "published": "2027-01-02T21:59:48+08:00",
+      "related": [
+        "richie-hawtin"
+      ],
+      "part_of": "richie-hawtin",
+      "connections": [
+        {
+          "id": "richie-hawtin",
+          "label": "Original Roundtable"
+        }
+      ]
+    },
+    {
       "id": "427055347",
       "format": "Reply",
       "title": "From Hollywood actors to a first birthday",
@@ -1777,10 +1888,10 @@
   ],
   "introduction": "I write on Substack about things I’m curious about, experiments I’ve run and conversations I’ve had with people whose work I find interesting. I built this index to make it easier for you and your AI assistant to explore my writing.\n\nVisit my Substack at https://goolamabbas.substack.com/",
   "counts": {
-    "pieces": 31,
+    "pieces": 32,
     "replies": 14,
-    "transcripts": 4,
-    "total": 49
+    "transcripts": 5,
+    "total": 51
   },
   "collection": {
     "question": "When do you walk away from something you’ve worked hard on?",
